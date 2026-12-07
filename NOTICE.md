@@ -1,0 +1,1 @@
+Independently authored code and synthetic probability laws under MIT. Source paper CC BY4.0 is cited; paper text/assets/figures not redistributed. No original implementation, student/client/medical data or restricted datasets included. No endorsement by paper authors or UMass Amherst.

@@ -1,0 +1,8 @@
+{
+  "python": "3.14.7",
+  "primary_dependencies": "Python standard library",
+  "models": "none",
+  "original_benchmarks": "not_run",
+  "data": "authored finite probability laws",
+  "fresh_environment_reproduction": false
+}
