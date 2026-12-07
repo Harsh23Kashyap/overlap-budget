@@ -1,0 +1,15 @@
+# Prospective protocol — Overlap Budget
+
+Pinned source: Avery, da Silva, Jensen, arXiv2607.05620v2PDFSHA735eaba2b870b0c1dc001788d257ef73db5e5979b741ba82330c73808d8b6130. Eq25sums miscoverage budgets; Eq26usesa+e(1−a). This is an isolated event-level arithmetic audit, not fullSafeOpt-CPC reproduction/theoremcounterexample. No weighted-exchangeability construction or actual optimization outcomes. No models/medicaldata.
+
+Fixed48budget cells: targetα∈{1/20,1/10,1/5,2/5}; percomponentε∈{0,1/100,1/50,1/20}; componentsm∈{1,2,3}; lexicographicα/ε/m order, IDs1..48. Combined marginale=mε (tightunionbound realized by mutuallyexclusivecomponent failures). Includeallcells, flaginfeasible ife>αwithoutclipping negative budgets to0 or scoringlaws. At e=α,zero a is feasible.
+
+Three matchedtarget/componentbudget choices: sourceEq26baselineaP=(α−e)/(1−e); simple uncorrectedcontrola0=α; robustordinaryunionboundaR=α−e. All are fixed atmaxallowedbytheirformula. Labels are not empiricalalgorithmviolationrates;P(A)=a is assumed for toy jointlaws.
+
+For each feasiblecell/rule enumerateoverlapc=P(AandB) at17equallyspaced points across [max(0,a+e−1),min(a,e)], includingendpoints, plus exactindependencec=ae ifnotalreadyoneofthosepoints. Deduplicateidenticalcvalues withincell/rule;degenerateintervalgives1law. Record gridindices andindependenceflag. No randomseed. Fourjointmassesordered neither,Aonly,Bonly,both: [1−a−e+c,a−c,e−c,c]. Set V=AorB (worstcompatibletruefailureevent); exactriskissumof3failureatoms. ConditionalBoutsideA=(e−c)/(1−a); denominatorpositive throughoutcohort. Percomponentconstruction splitsBonly/bothmass equally acrossm mutuallyexclusiveB_i, eachmarginalε.
+
+Primaryendpoint: numberofEq26lawrowswithP(V)>α, andnumberoffeasiblebudgetcellsadmittingatleastonesuchrow. Secondary: maximumexcess overα byrule, robustcontrol breaches, exactindependencecontrolriskvstarget, zeroεcontrol ande=αnullcases. Full finitecensuscounts not real-worldfrequencies. No confidence intervals or sampling inference. Expectedvalidconditionalrequirement isP(B|notA)≤e; independenceissufficientbutnotnecessary. Do not equate independentcomponent B_i with independentA/B.
+
+Independent checker: derive allowed overlap interval by intersecting four nonnegativity constraints; reconstruct full2×(m+1)rationalatomtable, sumA/B_i/V marginals andconditionals; comparetarget/budgets/risk/excess for everylaw; checkallinputcells/lawcoverage/IDs/endpoints/independencecontrol. Separately exact endpoint supremum. Plant jointmass,budget,input andmissinglawcorruptions;allmustreject. Preservefirstfailures anddeviations. Same-environment clean boundedrerunbytesmustmatch. PrimaryPython3standardlibraryonly. One census/check/replay budget,nostopping/tuningonresults.
+
+Interpretation: Anyabove-targetlawshows productbudgetnotjustifiedbytwo eventmarginals alone. It doesnotproveauthors' fullalgorithmrealizesthatlaw, violateconformalcoverageunderweightedexchangeability, or falsifyfulltheorem. Zero robustbreachesillustrate ordinaryunionboundundertheseassumedmarginals, not anewSafeOptguarantee. Originalcodeunavailable/redacted inreviewedsource; originalbenchmarknotrun.
