@@ -1,0 +1,39 @@
+{
+  "cells": 48,
+  "feasible": 44,
+  "infeasible": 4,
+  "zero_component_epsilon": 12,
+  "rules": {
+    "eq26": {
+      "laws": 552,
+      "above": 100,
+      "cells_with_any_above": 30,
+      "maximum_excess": [
+        3,
+        68
+      ],
+      "independent_above": 0
+    },
+    "uncorrected": {
+      "laws": 588,
+      "above": 544,
+      "cells_with_any_above": 32,
+      "maximum_excess": [
+        3,
+        20
+      ],
+      "independent_above": 32
+    },
+    "union": {
+      "laws": 553,
+      "above": 0,
+      "cells_with_any_above": 0,
+      "maximum_excess": [
+        0,
+        1
+      ],
+      "independent_above": 0
+    }
+  },
+  "raw_sha256": "98bd58b545f6d4fab5663954bbbd5fe44cdf435d4fd3be2f4f7105ff645bfeb3"
+}

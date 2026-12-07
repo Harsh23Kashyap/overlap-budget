@@ -1,0 +1,13 @@
+{
+  "cells": 48,
+  "joint_laws": 1693,
+  "component_atom_entries": 9900,
+  "mutants_rejected": [
+    "joint_mass",
+    "budget",
+    "input",
+    "missing_law"
+  ],
+  "raw_sha256": "98bd58b545f6d4fab5663954bbbd5fe44cdf435d4fd3be2f4f7105ff645bfeb3",
+  "independent": true
+}
