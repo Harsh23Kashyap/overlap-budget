@@ -1,0 +1,31 @@
+{
+  "scope": "Explicit public derivative; excludes source acquisitions, private correspondence and screenshots",
+  "files": {
+    ".github/workflows/pages.yml": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65",
+    "FINDINGS.md": "c8499699fbc55a080347e050bb09d1c2546361c6085904d392fdf3f11a461e64",
+    "LICENSE": "1569586c389171d91787d154fcc61fda7f884812ebc9854855e683850a124724",
+    "NOTICE.md": "3ccf98c342c3b68929a70b41310652d4738c337555c1b5b86d6a647b02cc63f9",
+    "PROTOCOL.md": "0ba79bd93597c07f20cadfd217375285b3eb635f5d180dc52548234251cdd01a",
+    "QUALITY.md": "80936da18e21dfd79584d83bd8b669d0dbad54187c54bd199098f1822fcc5376",
+    "README.md": "55bbccc17850850207666aecfb0358e4d85b63656c026b11d4b2f5a868f20692",
+    "SOURCES.md": "cf8c59218d4de6691b41c3f893f73a911f0134c2b33c93ca2fa1799704ffcda9",
+    "analysis/prospective-seal.json": "5c67a5a9ee82dfae520dad8e63f69b052c197cf0de91ba4d81647184d01919a3",
+    "analysis/replay.json": "30d69ea3b47b28ea6525766b4b07c9dca85f98e7c217ff576b2c266ab8356208",
+    "analysis/run.json": "8af4a95d32135336ba4959d0b09afabf1bceb454f30d41083230c33df99aaf17",
+    "analysis/staged-release-scan.json": "e92c32654a0f959585b9d89d413bd4f23de59744f4f7bf9fbfdd7569bd46bcf4",
+    "build.py": "f597ae03fcc3d406ae3def75135a18c1611ae44136acd290a8955787d79bdff5",
+    "check.py": "0c388bbf920164753e5f36e2422dcdeaf49b67c7a3cf59bdef7bf0a675d04c76",
+    "environment.json": "8ebf1d605a0d1b9b4518142b063d2478140b31b8809033b06fc947ae831ef931",
+    "inputs.json": "85e058b0004374bfde24f49ec6c5daa4e067e18b9a143eb3cbc079929d778624",
+    "results/independent-check.json": "1470274fd9a337aaf9bed87d6f950fdc8496ec7612b986a02c074400a412b8c4",
+    "results/study.json": "98bd58b545f6d4fab5663954bbbd5fe44cdf435d4fd3be2f4f7105ff645bfeb3",
+    "results/summary.json": "0c19d3fede88f89daa7a937ac9ebcb04801a4495c49aacadeb176774263501c3",
+    "run.py": "460223773dc4e089550499e1f66970cfc3cad507907639e6aa833c19e78dcd1c",
+    "wait_for_artifact.py": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b",
+    "website/404.html": "7efc255b903e47b76856500ef941dc89d16687e4ddb939a6b1e8d421e762aaf4",
+    "website/app.c43b24e8ecad3879.js": "c43b24e8ecad3879d1c57ffedaf05894878fa24dd7fec5503a60a8d7d6fdecd6",
+    "website/app.js": "c43b24e8ecad3879d1c57ffedaf05894878fa24dd7fec5503a60a8d7d6fdecd6",
+    "website/index.html": "493bf43b897012d692ee5e8499ddcdc14a856e076cab1ae0f7d3dff5bf5d359c",
+    "website/study.json": "98bd58b545f6d4fab5663954bbbd5fe44cdf435d4fd3be2f4f7105ff645bfeb3"
+  }
+}
